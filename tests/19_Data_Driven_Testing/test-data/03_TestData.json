@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Rohit",
+    "experience": 4,
+    "isTrainer": false,
+    "middleName": "",
+    "skills": [
+      "JavaScript",
+      "Playwright",
+      "Selenium"
+    ],
+    "address": {
+      "city": "Pune",
+      "country": "India"
+    }
+  }
+]
